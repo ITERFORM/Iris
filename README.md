@@ -129,7 +129,7 @@ Supported today: messages, receipts, typing indicators, file attachments, groups
 Iris was not on a roadmap. It grew beside two other projects:
 
 * **MazeMaker** applies the same instinct to memory.
-* **Daedalus** applies it to local agents and their context.
+* **Ariadne & Daedalus** applies it to local agents and their context.
 * **Iris** applies it to communication.
 
 They are not three layers of one product, and they share no library. They share a refusal: don't put state somewhere just because a server is convenient, and don't make infrastructure authoritative just because it sits in the middle.

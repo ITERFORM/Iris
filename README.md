@@ -12,6 +12,12 @@ It did not need a central server, so the server went. The gateway did not need a
 
 Somewhere along the way it stopped being a messaging app and became a rather elaborate argument with the network.
 
+<p align="center">
+  <img src="Iris.png"
+       width="1440">
+  <p align="center">
+</p>
+
 ---
 
 ## What it is

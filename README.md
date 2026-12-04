@@ -97,7 +97,7 @@ iris-messenger/
 ```
 
 ```bash
-./iris-messenger --port 9090
+./iris-messenger --port 49090
 ```
 
 The folder is the thing. Copy it to another machine and the identity moves with it. No hidden state elsewhere, no export format, no installer.
